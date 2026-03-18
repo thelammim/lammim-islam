@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lammim Islam — Front-End Developer & Local SEO Specialist</title>
+  <meta name="description" content="Lammim Islam — Front-End Developer & Local SEO / Google My Business Optimization Expert based in Bangladesh." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── CURSOR ── -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ── NAV ── -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">LI<span class="accent">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Work</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fa-solid fa-sun" id="themeIcon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="hero">
+    <div class="hero-grid-lines" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="hero-content">
+      <p class="hero-tag reveal">Available for projects <span class="pulse-dot"></span></p>
+      <h1 class="hero-name reveal">Lammim<br /><em>Islam</em></h1>
+      <p class="hero-sub reveal">Front-End Developer &amp; Local SEO Specialist</p>
+      <p class="hero-intro reveal">
+        I craft fast, pixel-perfect websites and help local businesses dominate Google Search — from clean code to optimised Google Business Profiles.
+      </p>
+      <div class="hero-cta reveal">
+        <a href="#contact" class="btn btn-primary">Hire Me</a>
+        <a href="#portfolio" class="btn btn-ghost">View Work</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat"><span class="stat-num">15+</span><span class="stat-label">Projects</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-num">2+</span><span class="stat-label">Years Exp.</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-num">89%</span><span class="stat-label">Satisfaction</span></div>
+      </div>
+    </div>
+
+    <!-- ── HERO VISUAL: Real Photo ── -->
+    <div class="hero-visual" aria-hidden="true">
+      <div class="avatar-frame">
+        <div class="avatar-inner avatar-photo">
+          <img src="feedback-1.jpeg" alt="Lammim Islam" class="avatar-img" />
+        </div>
+        <div class="avatar-ring ring-1"></div>
+        <div class="avatar-ring ring-2"></div>
+        <div class="avatar-badge badge-1"><i class="fa-brands fa-html5"></i></div>
+        <div class="avatar-badge badge-2"><i class="fa-brands fa-css3-alt"></i></div>
+        <div class="avatar-badge badge-3"><i class="fa-brands fa-js"></i></div>
+        <div class="avatar-badge badge-4"><i class="fa-brands fa-google"></i></div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-cue" aria-label="Scroll down">
+      <span class="scroll-line"></span>
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">01 / About</span>
+        <h2>Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p class="lead">
+            Hi, I'm <strong>Lammim Islam</strong> — a passionate Front-End Developer and Local SEO expert who bridges the gap between beautiful design and measurable digital visibility.
+          </p>
+          <p>
+            With hands-on expertise in HTML, CSS, and JavaScript, I build responsive, performant websites from scratch. On the SEO side, I specialise in Local SEO strategies and Google My Business optimisation that drive real foot-traffic and phone calls for businesses.
+          </p>
+          <p>
+            Whether you need a blazing-fast landing page or want your business to rank #1 in Google's Local Pack — I've got you covered.
+          </p>
+          <a href="mailto:thelammim@gmail.com" class="btn btn-primary">Let's Talk</a>
+        </div>
+        <div class="about-expertise reveal">
+          <div class="expertise-card">
+            <div class="exp-icon"><i class="fa-solid fa-code"></i></div>
+            <div>
+              <h4>Front-End Development</h4>
+              <p>HTML · CSS · JavaScript · Responsive Design</p>
+            </div>
+          </div>
+          <div class="expertise-card">
+            <div class="exp-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+            <div>
+              <h4>Responsive Web Design</h4>
+              <p>Mobile-first, cross-browser, pixel-perfect layouts</p>
+            </div>
+          </div>
+          <div class="expertise-card">
+            <div class="exp-icon"><i class="fa-solid fa-magnifying-glass-location"></i></div>
+            <div>
+              <h4>Local SEO</h4>
+              <p>On-page optimisation, citations, local keyword strategy</p>
+            </div>
+          </div>
+          <div class="expertise-card">
+            <div class="exp-icon"><i class="fa-brands fa-google"></i></div>
+            <div>
+              <h4>Google My Business</h4>
+              <p>GMB setup, optimisation, review strategy, posts</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SERVICES ── -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">02 / Services</span>
+        <h2>What I Do</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="svc-num">01</div>
+          <div class="svc-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <h3>Front-End Development</h3>
+          <p>Clean, semantic HTML5/CSS3/JS websites built for speed, accessibility, and scalability.</p>
+          <ul class="svc-list">
+            <li>Custom HTML/CSS/JS builds</li>
+            <li>Cross-browser compatibility</li>
+            <li>Performance optimisation</li>
+          </ul>
+          <div class="svc-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+        </div>
+        <div class="service-card reveal">
+          <div class="svc-num">02</div>
+          <div class="svc-icon"><i class="fa-solid fa-rocket"></i></div>
+          <h3>Landing Page Design</h3>
+          <p>High-converting, visually stunning landing pages crafted to turn visitors into customers.</p>
+          <ul class="svc-list">
+            <li>Conversion-focused layout</li>
+            <li>A/B test ready structure</li>
+            <li>Fast load times</li>
+          </ul>
+          <div class="svc-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+        </div>
+        <div class="service-card reveal">
+          <div class="svc-num">03</div>
+          <div class="svc-icon"><i class="fa-solid fa-gauge-high"></i></div>
+          <h3>Website Speed Optimisation</h3>
+          <p>Audit and optimise existing websites to score 90+ on Google PageSpeed Insights.</p>
+          <ul class="svc-list">
+            <li>Core Web Vitals audit</li>
+            <li>Image &amp; asset optimisation</li>
+            <li>Caching &amp; minification</li>
+          </ul>
+          <div class="svc-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+        </div>
+        <div class="service-card reveal">
+          <div class="svc-num">04</div>
+          <div class="svc-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+          <h3>Local SEO</h3>
+          <p>Get found by local customers searching on Google with targeted local SEO strategies.</p>
+          <ul class="svc-list">
+            <li>Local keyword research</li>
+            <li>On-page local signals</li>
+            <li>Citation building</li>
+          </ul>
+          <div class="svc-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+        </div>
+        <div class="service-card reveal">
+          <div class="svc-num">05</div>
+          <div class="svc-icon"><i class="fa-brands fa-google"></i></div>
+          <h3>GMB Optimisation</h3>
+          <p>Fully optimise your Google Business Profile to rank in the Local 3-Pack and attract more calls.</p>
+          <ul class="svc-list">
+            <li>Profile setup &amp; verification</li>
+            <li>Review management</li>
+            <li>GMB posts &amp; Q&amp;A</li>
+          </ul>
+          <div class="svc-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+        </div>
+        <div class="service-card service-cta reveal">
+          <p class="svc-cta-text">Have a project in mind?</p>
+          <a href="#contact" class="btn btn-primary">Get in Touch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PORTFOLIO ── -->
+  <section class="section portfolio" id="portfolio">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">03 / Portfolio</span>
+        <h2>Selected Work</h2>
+      </div>
+      <div class="portfolio-grid">
+
+        <!-- 1. Restaurant Landing Page -->
+        <div class="portfolio-card reveal" data-category="frontend">
+          <div class="pf-img pf-img-1">
+            <div class="pf-mockup">
+              <div class="mk-bar" style="background:#1a0c04;border-bottom:1px solid rgba(232,130,12,.2);">
+                <span style="font-family:serif;color:#e8820c;font-size:9px;letter-spacing:2px;">EMBER &amp; OAK</span>
+                <div style="margin-left:auto;display:flex;gap:5px;">
+                  <div style="width:22px;height:3px;background:rgba(255,255,255,.1);border-radius:2px;"></div>
+                  <div style="width:22px;height:3px;background:rgba(255,255,255,.1);border-radius:2px;"></div>
+                  <div style="width:30px;height:3px;background:#e8820c;border-radius:2px;"></div>
+                </div>
+              </div>
+              <div class="mk-body" style="background:linear-gradient(160deg,#1a0c04,#2d1608);">
+                <div style="font-family:serif;font-size:13px;color:#f5e6c8;line-height:1.2;margin-bottom:4px;">Fine Dining,<br/>Unforgettable<br/><span style="color:#e8820c;font-style:italic;">Evenings</span></div>
+                <div style="font-size:5px;color:#9a7a5a;letter-spacing:1px;text-transform:uppercase;margin-bottom:7px;">Est. 2018 · New York</div>
+                <div style="display:inline-block;background:#e8820c;color:#1a0e06;font-size:6px;font-weight:700;padding:4px 10px;border-radius:3px;margin-bottom:8px;">Reserve a Table</div>
+                <div style="display:flex;gap:5px;">
+                  <div style="flex:1;height:28px;border-radius:4px;background:rgba(232,130,12,.1);border:1px solid rgba(232,130,12,.2);display:flex;align-items:center;justify-content:center;font-size:10px;">🥩</div>
+                  <div style="flex:1;height:28px;border-radius:4px;background:rgba(232,130,12,.1);border:1px solid rgba(232,130,12,.2);display:flex;align-items:center;justify-content:center;font-size:10px;">🦞</div>
+                  <div style="flex:1;height:28px;border-radius:4px;background:rgba(232,130,12,.1);border:1px solid rgba(232,130,12,.2);display:flex;align-items:center;justify-content:center;font-size:10px;">🍷</div>
+                </div>
+              </div>
+            </div>
+            <div class="pf-overlay">
+              <a href="https://restaurant-landing-page-bd.netlify.app" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Live Preview</a>
+            </div>
+          </div>
+          <div class="pf-info">
+            <span class="pf-tag">Front-End</span>
+            <h3>Restaurant Landing Page</h3>
+            <p>Modern, mobile-first landing page for a local restaurant with online reservation CTA.</p>
+          </div>
+        </div>
+
+        <!-- 2. Dental Clinic GMB -->
+        <div class="portfolio-card reveal" data-category="seo">
+          <div class="pf-img pf-img-2">
+            <div class="pf-mockup">
+              <div class="mk-bar" style="background:#fff;border-bottom:1px solid #e2edf5;">
+                <span style="font-size:8px;color:#0f1f3d;font-weight:700;">Bright<span style="color:#0fa86e;">Smile</span></span>
+                <div style="margin-left:auto;display:flex;gap:4px;">
+                  <div style="width:18px;height:3px;background:#e2edf5;border-radius:2px;"></div>
+                  <div style="width:28px;height:3px;background:#0fa86e;border-radius:2px;"></div>
+                </div>
+              </div>
+              <div class="mk-body" style="background:#f0f8ff;">
+                <div style="display:flex;gap:6px;margin-bottom:7px;">
+                  <div style="flex:1;">
+                    <div style="font-size:8px;font-weight:700;color:#0f1f3d;margin-bottom:4px;">BrightSmile Dental<br/>Austin, TX</div>
+                    <div style="display:flex;gap:3px;">
+                      <span style="background:#0fa86e;color:#fff;font-size:4px;font-weight:700;padding:2px 5px;border-radius:8px;">#1 Local Pack</span>
+                      <span style="border:1px solid #0fa86e;color:#0fa86e;font-size:4px;font-weight:700;padding:2px 5px;border-radius:8px;">+312% Calls</span>
+                    </div>
+                  </div>
+                  <div style="width:54px;background:#fff;border-radius:5px;border:1px solid #dde8f0;padding:4px;flex-shrink:0;">
+                    <div style="color:#fbbc04;font-size:8px;letter-spacing:-1px;">★★★★★</div>
+                    <div style="font-size:4px;color:#0f1f3d;font-weight:700;">BrightSmile</div>
+                    <div style="font-size:4px;color:#7a9ab8;">187 reviews</div>
+                    <div style="display:flex;gap:2px;margin-top:2px;">
+                      <div style="background:#0fa86e;border-radius:2px;padding:1px 5px;font-size:4px;color:#fff;">Call</div>
+                      <div style="background:#1a7fe8;border-radius:2px;padding:1px 5px;font-size:4px;color:#fff;">Dir</div>
+                    </div>
+                  </div>
+                </div>
+                <div style="display:flex;gap:4px;">
+                  <div style="flex:1;background:#fff;border:1px solid #e2edf5;border-radius:4px;padding:4px;text-align:center;">
+                    <div style="font-size:11px;font-weight:800;color:#0fa86e;">#1</div>
+                    <div style="font-size:4px;color:#7a9ab8;">Local Pack</div>
+                  </div>
+                  <div style="flex:1;background:#fff;border:1px solid #e2edf5;border-radius:4px;padding:4px;text-align:center;">
+                    <div style="font-size:11px;font-weight:800;color:#0fa86e;">187</div>
+                    <div style="font-size:4px;color:#7a9ab8;">Reviews</div>
+                  </div>
+                  <div style="flex:1;background:#fff;border:1px solid #e2edf5;border-radius:4px;padding:4px;text-align:center;">
+                    <div style="font-size:11px;font-weight:800;color:#0fa86e;">60d</div>
+                    <div style="font-size:4px;color:#7a9ab8;">Sprint</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="pf-overlay">
+              <a href="https://dental-clinic-gmb-boost.netlify.app/" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Live Preview</a>
+            </div>
+          </div>
+          <div class="pf-info">
+            <span class="pf-tag">Local SEO</span>
+            <h3>Dental Clinic GMB Boost</h3>
+            <p>Full GMB optimisation that moved a dental clinic from page 3 to the Local 3-Pack in 60 days.</p>
+          </div>
+        </div>
+
+        <!-- 3. SaaS Product Website -->
+        <div class="portfolio-card reveal" data-category="frontend">
+          <div class="pf-img pf-img-3">
+            <div class="pf-mockup">
+              <div class="mk-bar" style="background:#fff;border-bottom:1px solid rgba(0,0,0,.07);">
+                <span style="font-size:9px;color:#1a1a2e;font-weight:700;">Flow<span style="color:#4f46e5;">lix</span></span>
+                <div style="margin-left:auto;display:flex;gap:4px;">
+                  <div style="width:22px;height:3px;background:rgba(0,0,0,.08);border-radius:2px;"></div>
+                  <div style="width:22px;height:3px;background:rgba(0,0,0,.08);border-radius:2px;"></div>
+                  <div style="width:28px;height:3px;background:#4f46e5;border-radius:2px;"></div>
+                </div>
+              </div>
+              <div class="mk-body" style="background:#f5f5fb;display:flex;gap:5px;">
+                <div style="width:26px;background:#4f46e5;border-radius:4px;padding:6px 3px;display:flex;flex-direction:column;gap:5px;align-items:center;flex-shrink:0;">
+                  <div style="width:14px;height:3px;background:rgba(255,255,255,.9);border-radius:1px;"></div>
+                  <div style="width:14px;height:3px;background:rgba(255,255,255,.3);border-radius:1px;"></div>
+                  <div style="width:14px;height:3px;background:rgba(255,255,255,.3);border-radius:1px;"></div>
+                  <div style="width:14px;height:3px;background:rgba(255,255,255,.3);border-radius:1px;"></div>
+                </div>
+                <div style="flex:1;display:flex;flex-direction:column;gap:4px;">
+                  <div style="display:flex;gap:3px;">
+                    <div style="flex:1;background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:3px;padding:4px;"><div style="font-size:9px;font-weight:700;color:#1a1a2e;">2.4k</div><div style="font-size:4px;color:#9090b0;">Users</div></div>
+                    <div style="flex:1;background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:3px;padding:4px;"><div style="font-size:9px;font-weight:700;color:#4f46e5;">98%</div><div style="font-size:4px;color:#9090b0;">Uptime</div></div>
+                    <div style="flex:1;background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:3px;padding:4px;"><div style="font-size:9px;font-weight:700;color:#1a1a2e;">$12k</div><div style="font-size:4px;color:#9090b0;">MRR</div></div>
+                  </div>
+                  <div style="background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:3px;padding:4px;flex:1;display:flex;align-items:flex-end;gap:2px;">
+                    <div style="flex:1;background:#4f46e5;opacity:.3;border-radius:1px 1px 0 0;height:35%;"></div>
+                    <div style="flex:1;background:#4f46e5;opacity:.5;border-radius:1px 1px 0 0;height:50%;"></div>
+                    <div style="flex:1;background:#4f46e5;opacity:.5;border-radius:1px 1px 0 0;height:45%;"></div>
+                    <div style="flex:1;background:#4f46e5;opacity:.7;border-radius:1px 1px 0 0;height:65%;"></div>
+                    <div style="flex:1;background:#4f46e5;border-radius:1px 1px 0 0;height:85%;"></div>
+                    <div style="flex:1;background:#4f46e5;border-radius:1px 1px 0 0;height:75%;"></div>
+                    <div style="flex:1;background:#4f46e5;border-radius:1px 1px 0 0;height:100%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="pf-overlay">
+              <a href="https://sass-website-main.netlify.app/" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Live Preview</a>
+            </div>
+          </div>
+          <div class="pf-info">
+            <span class="pf-tag">Front-End</span>
+            <h3>SaaS Product Website</h3>
+            <p>Clean, animated product site for a SaaS startup with smooth scroll and dark mode.</p>
+          </div>
+        </div>
+
+        <!-- 4. Law Firm Local SEO -->
+        <div class="portfolio-card reveal" data-category="seo">
+          <div class="pf-img pf-img-4">
+            <div class="pf-mockup">
+              <div class="mk-bar" style="background:rgba(0,0,0,.6);border-bottom:1px solid rgba(201,168,76,.15);">
+                <span style="font-family:serif;font-size:8px;color:#c9a84c;letter-spacing:1px;">NEXUS LAW GROUP</span>
+              </div>
+              <div class="mk-body" style="background:linear-gradient(160deg,#0e1016,#161c28);">
+                <div style="font-size:5px;color:#c9a84c;letter-spacing:2px;text-transform:uppercase;margin-bottom:3px;">LOCAL SEO · HOUSTON TX</div>
+                <div style="font-family:serif;font-size:13px;color:#e8dcc8;line-height:1.2;margin-bottom:6px;">Ranked <span style="color:#c9a84c;">#1</span><br/>in 100 Days</div>
+                <div style="display:flex;gap:4px;margin-bottom:6px;">
+                  <div style="background:rgba(201,168,76,.08);border:1px solid rgba(201,168,76,.2);border-radius:4px;padding:4px 5px;text-align:center;">
+                    <div style="font-size:11px;font-weight:800;color:#c9a84c;line-height:1;">#1</div>
+                    <div style="font-size:4px;color:#6a7a8a;">Local Pack</div>
+                  </div>
+                  <div style="background:rgba(201,168,76,.08);border:1px solid rgba(201,168,76,.2);border-radius:4px;padding:4px 5px;text-align:center;">
+                    <div style="font-size:11px;font-weight:800;color:#69b5ff;line-height:1;">+418%</div>
+                    <div style="font-size:4px;color:#6a7a8a;">Calls</div>
+                  </div>
+                  <div style="background:rgba(201,168,76,.08);border:1px solid rgba(201,168,76,.2);border-radius:4px;padding:4px 5px;text-align:center;">
+                    <div style="font-size:11px;font-weight:800;color:#c9a84c;line-height:1;">68</div>
+                    <div style="font-size:4px;color:#6a7a8a;">Citations</div>
+                  </div>
+                </div>
+                <div style="display:flex;flex-direction:column;gap:2px;">
+                  <div style="display:flex;justify-content:space-between;background:rgba(255,255,255,.03);border-radius:2px;padding:2px 5px;">
+                    <span style="font-size:5px;color:#8a9ab0;">Houston injury lawyer</span>
+                    <span style="font-size:5px;font-weight:700;color:#c9a84c;">#1</span>
+                  </div>
+                  <div style="display:flex;justify-content:space-between;background:rgba(255,255,255,.03);border-radius:2px;padding:2px 5px;">
+                    <span style="font-size:5px;color:#8a9ab0;">Car accident attorney</span>
+                    <span style="font-size:5px;font-weight:700;color:#c9a84c;">#2</span>
+                  </div>
+                  <div style="display:flex;justify-content:space-between;background:rgba(255,255,255,.03);border-radius:2px;padding:2px 5px;">
+                    <span style="font-size:5px;color:#8a9ab0;">Best law firm Houston</span>
+                    <span style="font-size:5px;font-weight:700;color:#c9a84c;">#1</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="pf-overlay">
+              <a href="https://law-firm-local-seo.netlify.app/" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Live Preview</a>
+            </div>
+          </div>
+          <div class="pf-info">
+            <span class="pf-tag">Local SEO</span>
+            <h3>Law Firm Local SEO Campaign</h3>
+            <p>Citation building &amp; on-page local SEO strategy that tripled organic calls for a law firm.</p>
+          </div>
+        </div>
+
+        <!-- 5. E-Commerce Speed Overhaul -->
+        <div class="portfolio-card reveal" data-category="frontend">
+          <div class="pf-img pf-img-5">
+            <div class="pf-mockup">
+              <div class="mk-bar" style="background:#040d0a;border-bottom:1px solid rgba(0,230,118,.12);">
+                <span style="font-family:monospace;font-size:7px;color:#00e676;letter-spacing:1px;">$ lighthouse audit</span>
+              </div>
+              <div class="mk-body" style="background:linear-gradient(160deg,#060d10,#091420);">
+                <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px;">
+                  <div style="text-align:center;">
+                    <div style="width:32px;height:32px;border-radius:50%;border:2.5px solid #ff5252;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:#ff5252;margin:0 auto 2px;">21</div>
+                    <div style="font-size:4px;color:#3a5068;font-family:monospace;">BEFORE</div>
+                  </div>
+                  <div style="font-size:14px;font-weight:700;color:#00b050;">→</div>
+                  <div style="text-align:center;">
+                    <div style="width:32px;height:32px;border-radius:50%;border:2.5px solid #00e676;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:#00e676;margin:0 auto 2px;">96</div>
+                    <div style="font-size:4px;color:#3a5068;font-family:monospace;">AFTER</div>
+                  </div>
+                  <div style="margin-left:auto;text-align:right;">
+                    <div style="font-size:11px;font-weight:700;color:#00e676;font-family:monospace;">+28%</div>
+                    <div style="font-size:4px;color:#3a5068;font-family:monospace;">conversions</div>
+                  </div>
+                </div>
+                <div style="display:flex;flex-direction:column;gap:3px;">
+                  <div style="display:flex;align-items:center;gap:4px;">
+                    <span style="font-family:monospace;font-size:5px;color:#3a6050;width:26px;flex-shrink:0;">LCP</span>
+                    <div style="flex:1;height:4px;background:#0d1f18;border-radius:2px;overflow:hidden;"><div style="width:83%;height:100%;background:#00e676;border-radius:2px;"></div></div>
+                    <span style="font-family:monospace;font-size:5px;color:#00e676;width:24px;text-align:right;">1.9s</span>
+                  </div>
+                  <div style="display:flex;align-items:center;gap:4px;">
+                    <span style="font-family:monospace;font-size:5px;color:#3a6050;width:26px;flex-shrink:0;">TBT</span>
+                    <div style="flex:1;height:4px;background:#0d1f18;border-radius:2px;overflow:hidden;"><div style="width:90%;height:100%;background:#00e676;border-radius:2px;"></div></div>
+                    <span style="font-family:monospace;font-size:5px;color:#00e676;width:24px;text-align:right;">92ms</span>
+                  </div>
+                  <div style="display:flex;align-items:center;gap:4px;">
+                    <span style="font-family:monospace;font-size:5px;color:#3a6050;width:26px;flex-shrink:0;">CLS</span>
+                    <div style="flex:1;height:4px;background:#0d1f18;border-radius:2px;overflow:hidden;"><div style="width:95%;height:100%;background:#69f0ae;border-radius:2px;"></div></div>
+                    <span style="font-family:monospace;font-size:5px;color:#69f0ae;width:24px;text-align:right;">0.02</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="pf-overlay">
+              <a href="https://e-commerce-case-speed.netlify.app/" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Live Preview</a>
+            </div>
+          </div>
+          <div class="pf-info">
+            <span class="pf-tag">Speed Optimisation</span>
+            <h3>E-Commerce Speed Overhaul</h3>
+            <p>Improved a WooCommerce store's LCP from 8 s → 1.9 s and boosted conversions 28%.</p>
+          </div>
+        </div>
+
+        <!-- 6. Personal Portfolio Template -->
+        <div class="portfolio-card reveal" data-category="frontend">
+          <div class="pf-img pf-img-6">
+            <div class="pf-mockup">
+              <div class="mk-bar" style="background:rgba(10,14,26,.9);border-bottom:1px solid rgba(0,212,200,.1);">
+                <span style="font-family:'Syne',sans-serif;font-size:9px;color:#e8eaf0;">LI<span style="color:#00d4c8;">.</span></span>
+                <div style="margin-left:auto;display:flex;gap:4px;">
+                  <div style="width:18px;height:3px;background:rgba(255,255,255,.08);border-radius:2px;"></div>
+                  <div style="width:18px;height:3px;background:rgba(255,255,255,.08);border-radius:2px;"></div>
+                  <div style="width:24px;height:3px;background:#00d4c8;border-radius:2px;"></div>
+                </div>
+              </div>
+              <div class="mk-body" style="background:linear-gradient(160deg,#0a0e1a,#0f1525);">
+                <div style="display:inline-flex;align-items:center;gap:4px;background:rgba(0,212,200,.1);border:1px solid rgba(0,212,200,.2);border-radius:20px;padding:2px 7px;margin-bottom:5px;">
+                  <div style="width:4px;height:4px;border-radius:50%;background:#00d4c8;"></div>
+                  <span style="font-size:4px;color:#00d4c8;letter-spacing:1px;">AVAILABLE FOR PROJECTS</span>
+                </div>
+                <div style="font-family:'Syne',sans-serif;font-size:15px;font-weight:800;color:#e8eaf0;line-height:1.0;margin-bottom:4px;">Lammim<br/><span style="color:#00d4c8;">Islam</span></div>
+                <div style="font-size:6px;color:#7a859a;margin-bottom:8px;">Front-End Dev &amp; Local SEO▮</div>
+                <div style="display:flex;gap:3px;">
+                  <div style="flex:1;height:20px;border-radius:3px;background:rgba(0,212,200,.06);border:1px solid rgba(0,212,200,.1);"></div>
+                  <div style="flex:1;height:20px;border-radius:3px;background:rgba(0,212,200,.06);border:1px solid rgba(0,212,200,.1);"></div>
+                  <div style="flex:1;height:20px;border-radius:3px;background:rgba(0,212,200,.06);border:1px solid rgba(0,212,200,.1);"></div>
+                </div>
+              </div>
+            </div>
+            <div class="pf-overlay">
+              <a href="https://personal-portfolio-template-usa.netlify.app/" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Live Preview</a>
+            </div>
+          </div>
+          <div class="pf-info">
+            <span class="pf-tag">Front-End</span>
+            <h3>Personal Portfolio Template</h3>
+            <p>Minimal, animated portfolio template for creatives — now used by 200+ designers.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">04 / Skills</span>
+        <h2>My Expertise</h2>
+      </div>
+      <div class="skills-layout">
+        <div class="skills-bars reveal">
+          <div class="skill-item" data-pct="95">
+            <div class="skill-meta">
+              <span class="skill-name"><i class="fa-brands fa-html5"></i> HTML5</span>
+              <span class="skill-pct">95%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-pct="90">
+            <div class="skill-meta">
+              <span class="skill-name"><i class="fa-brands fa-css3-alt"></i> CSS3 / SCSS</span>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-pct="80">
+            <div class="skill-meta">
+              <span class="skill-name"><i class="fa-brands fa-js"></i> JavaScript</span>
+              <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-pct="92">
+            <div class="skill-meta">
+              <span class="skill-name"><i class="fa-solid fa-mobile-screen"></i> Responsive Design</span>
+              <span class="skill-pct">92%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-pct="88">
+            <div class="skill-meta">
+              <span class="skill-name"><i class="fa-solid fa-magnifying-glass-location"></i> Local SEO</span>
+              <span class="skill-pct">88%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-pct="93">
+            <div class="skill-meta">
+              <span class="skill-name"><i class="fa-brands fa-google"></i> Google Business Profile</span>
+              <span class="skill-pct">93%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+        </div>
+        <div class="skills-tags reveal">
+          <h3>Tools &amp; Technologies</h3>
+          <div class="tag-cloud">
+            <span class="tag">VS Code</span>
+            <span class="tag">Git / GitHub</span>
+            <span class="tag">Figma</span>
+            <span class="tag">Google Search Console</span>
+            <span class="tag">Google Analytics</span>
+            <span class="tag">Google Business Profile</span>
+            <span class="tag">SEMrush</span>
+            <span class="tag">Ahrefs</span>
+            <span class="tag">BrightLocal</span>
+            <span class="tag">Canva</span>
+            <span class="tag">WordPress</span>
+            <span class="tag">PageSpeed Insights</span>
+            <span class="tag">Flexbox</span>
+            <span class="tag">CSS Grid</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">05 / Contact</span>
+        <h2>Let's Work Together</h2>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-info reveal">
+          <p class="contact-intro">Have a project or question? Drop me a message — I typically respond within 24 hours.</p>
+          <div class="contact-links">
+            <a href="mailto:thelammim@gmail.com" class="contact-link">
+              <div class="cl-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <span class="cl-label">Email</span>
+                <span class="cl-val">thelammim@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://wa.me/8801511547636" class="contact-link" target="_blank" rel="noopener">
+              <div class="cl-icon"><i class="fa-brands fa-whatsapp"></i></div>
+              <div>
+                <span class="cl-label">WhatsApp</span>
+                <span class="cl-val">+880 1511-547636</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/thelammim" class="contact-link" target="_blank" rel="noopener">
+              <div class="cl-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+              <div>
+                <span class="cl-label">LinkedIn</span>
+                <span class="cl-val">/in/thelammim</span>
+              </div>
+            </a>
+          </div>
+          <div class="social-row">
+            <a href="https://www.linkedin.com/in/thelammim" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://web.facebook.com/thelammim" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.behance.net/lammimislam" target="_blank" rel="noopener" aria-label="Behance"><i class="fa-brands fa-behance"></i></a>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="fname">Name</label>
+              <input type="text" id="fname" name="name" placeholder="Your full name" required />
+            </div>
+            <div class="field">
+              <label for="femail">Email</label>
+              <input type="email" id="femail" name="email" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="field">
+            <label for="fmsg">Message</label>
+            <textarea id="fmsg" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <span>Send Message</span>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="fa-solid fa-circle-check"></i> Message sent! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo">LI<span class="accent">.</span></a>
+          <p>Front-End Developer &amp; Local SEO Specialist building digital experiences that matter.</p>
+          <div class="social-row">
+            <a href="https://www.linkedin.com/in/thelammim" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://web.facebook.com/thelammim" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.behance.net/lammimislam" target="_blank" rel="noopener" aria-label="Behance"><i class="fa-brands fa-behance"></i></a>
+          </div>
+        </div>
+        <nav class="footer-nav">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Work</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="footer-services">
+          <h4>Services</h4>
+          <ul>
+            <li>Front-End Development</li>
+            <li>Landing Page Design</li>
+            <li>Speed Optimisation</li>
+            <li>Local SEO</li>
+            <li>GMB Optimisation</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Lammim Islam. All rights reserved.</p>
+        <p>Made with <i class="fa-solid fa-heart accent"></i> and clean code.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
